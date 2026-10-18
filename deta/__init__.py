@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import importlib
 
-__version__ = "0.2.53"
+__version__ = "0.2.54"
 
 _LAZY_EXPORTS = {
     "InfraTopology": ("deta.builder.topology", "InfraTopology"),
